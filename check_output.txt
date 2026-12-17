@@ -1,0 +1,5 @@
+Werner parameters and 840 relative-error tests passed; boundary control detected.
+Dimension-four odd-term tests passed: 861 (N,n) pairs.
+79 swap-count event tests passed (rational relaxation of exponential tails).
+20 Fourier checks including 5 non-PPT controls; rotated Hadamard checks passed.
+130 grouped SR-two tests and unrestricted-rank controls passed.
